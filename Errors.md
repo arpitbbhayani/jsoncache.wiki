@@ -1,6 +1,6 @@
 All errors are defined under `jsoncache.error` so importing them goes like this
 
-```
+```python
 from jsoncache.errors import NotInCacheError
 ```
 
