@@ -1,8 +1,9 @@
 1. [What is jsoncache?](#what-is-jsoncache)
 2. [Motivation](#motivation)
-3. [Glimpse](#glimpse)
-4. [Installation](#installation)
-5. [Add Your First Item In Bucket List](#add-your-first-item-in-bucket-list)
+3. [Installation](#installation)
+4. [Getting started with jsoncache](#getting-started-with-jsoncache)
+5. [Contribution](#contribution)
+6. [Issues](#issues)
 
 ## What Is jsoncache?
 **jsoncache** is a file based JSON cache though which you can put and fetch
@@ -46,10 +47,6 @@ If something is not cache and you are trying to fetch it, jsoncache will raise
 an exception `NotInCacheError`.
 
 More info about `get`, `put`, `delete` and errors can be found in documentation [here](../../wiki).
-
-## Documentation
-A compehensive documentation can be found [here](../../wiki).
-Lot of efforts have been put into this, hope you find it useful :smile:
 
 ## Contribution
 In case you loved this utility and have a great feature idea, then feel free to contribute . The complete utility is written in [Python](https://docs.python.org/). So for contributing all you need to have is working knowledge of Python.
