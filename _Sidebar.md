@@ -5,7 +5,7 @@
   - [Put a Record](Put)
   - [Get a Record](Get)
   - [Delete a Record](Delete)
-  - [Exceptions](Exceptions)
+  - [Errors](Errors)
 - [Testing](Testing)
 - [Contributions](Contributions)
   - [Future Features](Future Features)
