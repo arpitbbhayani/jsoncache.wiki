@@ -19,4 +19,4 @@ If something is not cache and you are trying to fetch it,
 `NotInCacheError` error is raised.
 
 More info about [get](Get), [put](Put), [delete](Delete) and [errors](Errors) can be found in
-documentation [here](../../wiki).
+documentation [here](../wiki).
