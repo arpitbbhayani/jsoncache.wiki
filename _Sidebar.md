@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Usage](Usage)
+  - [Initializing](Initializing)
   - [Put a Record](Put)
   - [Get a Record](Get)
   - [Delete a Record](Delete)
