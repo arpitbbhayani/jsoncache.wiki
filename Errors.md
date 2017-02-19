@@ -1,11 +1,11 @@
-### CacheError
+### `CacheError`
 
-### NotInCacheError
+### `NotInCacheError`
 
-### CacheIOError
+### `CacheIOError`
 
-### CacheInitError
+### `CacheInitError`
 
-### ArgumentError
+### `ArgumentError`
 
-### CacheUpdateError
+### `CacheUpdateError`
