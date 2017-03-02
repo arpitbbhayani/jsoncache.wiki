@@ -12,7 +12,7 @@ cache.put('key', 'value')
 put(*args)
 ```
 
-`put` method accepts any number of arguments. These arguments will represent the nested path inside the JSON object.
+`put` method accepts variable number of arguments. These arguments will represent the nested path inside the JSON object.
 
 `cache.put('name', 'first', 'Arpit')` will result into JSON looking something like this
 
