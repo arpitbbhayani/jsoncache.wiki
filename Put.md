@@ -34,7 +34,7 @@ While putting record in cache following exceptions might be raised
 
 #### CacheIOError
 This error is raised when there is something wrong with reading and writing JSON content.
- - When reading from the cache file is not possible.
+ - When reading from the cache file is not possible due to some IO error
  - When cache file is not a valid JSON file. This will happen if someone manually changed the content of the cache file.
 
 #### CacheUpdateError
