@@ -32,6 +32,9 @@ put(*args)
 ### Exceptions
 While putting record in cache following exceptions might be raised
 
+#### ArgumentError
+This error is raised when minimum number of arguments required by `put` are not passed while calling the method.
+
 #### CacheIOError
 This error is raised when there is something wrong with reading and writing JSON content.
  - When reading from the cache file is not possible due to some IO error
