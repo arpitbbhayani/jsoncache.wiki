@@ -26,7 +26,8 @@ put(*args)
 
 ### Constraints
  - at least one key and one value should be given as argument to method `put`
- - 
+ - value to be stored should be of valid JSON datatype
+ - series of keys provided should all be strings
 
 ### Exceptions
 While putting record in cache following exceptions might be raised
