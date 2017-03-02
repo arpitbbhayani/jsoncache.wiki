@@ -13,7 +13,7 @@ v = cache.get('key')  # v -> 'value'
 get(*args)
 ```
 
-`get` method accepts any number of arguments. These arguments will represent the nested path inside the JSON object for which value is to be retrieved. If data is not there in cache, a `NotInCacheError` error is raised.
+`get` method accepts variable number of arguments. These arguments will represent the nested path inside the JSON object for which value is to be retrieved. If data is not there in cache, a `NotInCacheError` error is raised.
 
 ```json
 {
