@@ -10,10 +10,10 @@ cache.delete('key')  # v -> 'value'
 
 ### Usage
 ```python
-get(*args)
+delete(*args)
 ```
 
-`get` method accepts any number of arguments. These arguments will represent the nested path inside the JSON object for which value is to be retrieved. If data is not there in cache, a `NotInCacheError` error is raised.
+`delete` method accepts variable number of arguments. These arguments will represent the nested path inside the JSON object that is to be deleted. If the path provided is invalid, a `NotInCacheError` error is raised.
 
 ```json
 {
@@ -22,14 +22,23 @@ get(*args)
     }
 }
 ```
-`cache.get('name', 'first')` will return 'Arpit'.
+`cache.delete('name', 'first')` will make the JSON like this
+
+```json
+{
+    "name": {}
+}
+```
 
 ### Constraints
- - at least one key should be given as argument to method `get`
+ - at least one key should be given as argument to method `delete`
  - series of keys provided should all be strings
 
 ### Exceptions
 While putting record in cache following exceptions might be raised
+
+#### ArgumentError
+This error is raised when minimum number of arguments required by `delete` are not passed while calling the method.
 
 #### NotInCacheError
 This error is raised when the key looked for does not exist in cache.
