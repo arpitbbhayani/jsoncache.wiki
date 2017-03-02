@@ -10,7 +10,7 @@ cache = JSONCache('cache.json')
 JSONCache(file_path)
 ```
 
-The JSONCache object expects the complete filepath to the JSON file that will represent the cache. If the file does not exist, it will create the file for you.
+The JSONCache object constructor expects the complete filepath to the JSON file that will represent the cache. If the file does not exist, it will create the empty file for you.
 
 ### Exceptions
 While creating the object some exceptions might be raised
