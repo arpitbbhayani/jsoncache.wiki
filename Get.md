@@ -31,6 +31,9 @@ get(*args)
 ### Exceptions
 While putting record in cache following exceptions might be raised
 
+#### ArgumentError
+This error is raised when minimum number of arguments required by `put` are not passed while calling the method.
+
 #### NotInCacheError
 This error is raised when the key looked for does not exist in cache.
 
