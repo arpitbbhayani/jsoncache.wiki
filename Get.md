@@ -5,7 +5,7 @@ Example of getting data from the cache
 ```python
 from jsoncache import JSONCache
 
-cache = JSONCache('cache.json')
+cache = JSONCache()
 cache.put('key', 'value')
 v = cache.get('key')  # v -> 'value'
 ```
