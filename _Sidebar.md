@@ -5,6 +5,7 @@
   - [Put a Record](Put)
   - [Get a Record](Get)
   - [Delete a Record](Delete)
+  - [Dumping the cache to file](Save)
   - [Errors](Errors)
 - [Testing](Testing)
 - [Contributions](Contributions)
