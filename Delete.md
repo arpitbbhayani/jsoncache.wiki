@@ -5,7 +5,7 @@ Example of deleting data from the cache
 ```python
 from jsoncache import JSONCache
 
-cache = JSONCache('cache.json')
+cache = JSONCache()
 cache.put('key', 'value')
 cache.delete('key')  # v -> 'value'
 ```
