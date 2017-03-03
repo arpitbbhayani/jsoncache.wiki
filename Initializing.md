@@ -10,7 +10,9 @@ cache = JSONCache(filepath='mycache.json', autosave=True)
 JSONCache(filepath='cache.json', autosave=False)
 ```
 
-The JSONCache object constructor expects the complete filepath to the JSON file that will represent the cache. If the file does not exist, it will create the empty file for you.
+#### Arguments
+ - filepath: the cache file path. When `.save()` method is called, all of your cache content will be dumped here. The default cache file is `cache.json`. If the file does not exist, it will create the empty file for you.
+ - autosave: this parameter expects a boolean value. If `autosave` is `True` then on every call to `save`, `delete` and `put`, all of your cache contents will be dumped into the cache file. Otherwise the changes will be made in the in-memory dictionary object.
 
 ### Exceptions
 While creating the object some exceptions might be raised
