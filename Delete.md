@@ -1,3 +1,5 @@
+`delete` will delete a specific key from JSON cache. Depending on the `autosave` option providing during initialisation of JSONCache the contents will be saved or not in the cache file. If the path provided is invalid, a `NotInCacheError` error is raised.
+
 Example of deleting data from the cache
 
 ```python
@@ -13,7 +15,7 @@ cache.delete('key')  # v -> 'value'
 delete(*args)
 ```
 
-`delete` method accepts variable number of arguments. These arguments will represent the nested path inside the JSON object that is to be deleted. If the path provided is invalid, a `NotInCacheError` error is raised.
+`delete` method accepts variable number of arguments. These arguments will represent the nested path inside the JSON object that is to be deleted.
 
 ```json
 {
