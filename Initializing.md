@@ -2,12 +2,12 @@ Initializing the JSONCache looks something like this
 
 ```python
 from jsoncache import JSONCache
-cache = JSONCache('cache.json')
+cache = JSONCache(filepath='mycache.json', autosave=True)
 ```
 
 ### Usage
 ```python
-JSONCache(file_path)
+JSONCache(filepath='cache.json', autosave=False)
 ```
 
 The JSONCache object constructor expects the complete filepath to the JSON file that will represent the cache. If the file does not exist, it will create the empty file for you.
