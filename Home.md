@@ -2,8 +2,9 @@
 2. [Motivation](#motivation)
 3. [Installation](#installation)
 4. [Getting started with jsoncache](#getting-started-with-jsoncache)
-5. [Contribution](#contribution)
-6. [Issues](#issues)
+5. [Advantages](#advantages)
+6. [Contribution](#contribution)
+7. [Issues](#issues)
 
 ## What Is jsoncache?
 **jsoncache** is a file based JSON cache though which you can put and fetch
@@ -47,6 +48,42 @@ If something is not cache and you are trying to fetch it, jsoncache will raise
 an exception `NotInCacheError`.
 
 More info about `get`, `put`, `delete` and errors can be found in documentation [here](../../wiki).
+
+## Advantages
+Now you may say, what's new with this; I can simply use `import json`.
+
+But hold on, there is one advantage using this library and that is syntactic sugar and convinience.
+Suppose you have to fetch firstname from json below
+
+```json
+{
+    "home_user": {
+        "name": {
+            "firstname": "Arpit"
+        }
+    }
+}
+```
+If you use `json` module, your code wil look something like this
+```python
+name = j.get('home_user').get('name').get('firstname')
+```
+
+With this piece of code, you have to check if key exists and if not handle exceptions
+and/or None values.
+
+With this library you can do just this
+```python
+j.get('home_user', 'name', 'firstname')
+```
+Above code will raise an exception if any of the key does not exist.
+
+Similarly while putting data into JSON. You have to explicitly take care that all intermediatory
+keys exist. But with this you can do simply this
+
+```python
+j.put('home_user', 'name', 'firstname', 'Arpit')
+```
 
 ## Contribution
 In case you loved this utility and have a great feature idea, then feel free to contribute . The complete utility is written in [Python](https://docs.python.org/). So for contributing all you need to have is working knowledge of Python.
