@@ -5,7 +5,7 @@ Example of putting data in cache
 ```python
 from jsoncache import JSONCache
 
-cache = JSONCache('cache.json')
+cache = JSONCache()
 cache.put('key', 'value')
 ```
 
