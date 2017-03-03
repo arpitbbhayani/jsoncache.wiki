@@ -1,3 +1,5 @@
+`put` will put data into JSON cache. Depending on the `autosave` option providing during initialisation of JSONCache the contents will be saved or not in the cache file.
+
 Example of putting data in cache
 
 ```python
