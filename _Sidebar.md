@@ -10,4 +10,5 @@
 - [Testing](Testing)
 - [Contributions](Contributions)
   - [Future Features](Future Features)
+- [Version Log][Version Log]
 - [FAQs](FAQs)
